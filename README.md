@@ -1,3 +1,5 @@
+> **This repository has moved** to [damoneycash/freelance-projects/tree/main/inrae-hr-app](https://github.com/damoneycash/freelance-projects/tree/main/inrae-hr-app) and is archived.
+
 # 📊 INRAE HR Needs Explorer — Freelance data automation
 
 Streamlit application built during a freelance mission for **INRAE** (French National Research Institute for Agriculture, Food and Environment) to help the HR and Finance departments explore staffing-needs spreadsheets without manual Excel work.
